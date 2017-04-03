@@ -16,7 +16,7 @@ Popular database migration tools (e.g. Flyway, Liquibase) are tailored for relat
 * etc.
 
 **Why not extend the existing Cassandra Migration project?**<br />
-The project this tool is based on ([contrast-security](https://github.com/Contrast-Security-OSS) / [cassandra-migration](https://github.com/Contrast-Security-OSS/cassandra-migration)) does not seem to be actively maintained any more. Several important PRs have been left open for months and there was an immediate need to support Cassandra driver v3.x. 
+The project this tool is based on ([Contrast-Security-OSS](https://github.com/Contrast-Security-OSS) / [cassandra-migration](https://github.com/Contrast-Security-OSS/cassandra-migration)) does not seem to be actively maintained any more. Several important PRs have been left open for months and there was an immediate need to support Cassandra driver v3.x. 
 
 **Why Kotlin?**<br />
 There are various reasons why Kotlin was chosen, but the three main reasons are:
