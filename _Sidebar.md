@@ -6,3 +6,4 @@
    1. [Script Types (CQL / Java classes)](https://github.com/builtamont-oss/cassandra-migration/wiki/Script-Types)
    1. [Standalone Migration](https://github.com/builtamont-oss/cassandra-migration/wiki/Standalone-Migration)
    1. [Library API Migration](https://github.com/builtamont-oss/cassandra-migration/wiki/API-Migration)
+1. [Testing](https://github.com/builtamont-oss/cassandra-migration/wiki/Testing)
