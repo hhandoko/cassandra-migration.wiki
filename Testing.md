@@ -6,7 +6,9 @@ Run `mvn verify` to run the integration tests.
 
 *NOTE: The integration test might complain about some missing [SIGAR binaries], this can be safely ignored. If you wish, you can download the missing binaries and set `java.library.path` parameter to point to the containing folder (e.g. `mvn verify -Djava.library.path=lib` where `lib` is the `/lib` folder relative to the project root).*
 
-### Travis CI Integration Test Matrix
+## Travis CI (Release) Integration Test
+
+The following table outlines the different types of JVM version and Cassandra distributions the `cassandra-migration` is being release-tested against:
 
 | Casandra Distribution         | OpenJDK 1.7 | Oracle JDK 1.7 | Oracle JDK 1.8 |
 | ----------------------------- |:-----------:|:--------------:|:--------------:|
@@ -14,7 +16,9 @@ Run `mvn verify` to run the integration tests.
 | Apache Cassandra 3.9          |             |                | `YES`          |
 | DataStax Enterprise Community | `YES`       | `YES`          | `YES`          |
 
-### Vagrant (Local VM) Integration Test
+Please refer to the [.travis.yml] file to view the exact Travis CI configuration.
+
+## Vagrant (Local VM) Integration Test
 
 It is possible to run local integration tests against other version or distribution not covered under Travis CI. There are two main steps involved:
 
@@ -23,7 +27,7 @@ It is possible to run local integration tests against other version or distribut
 
 *NOTE: Ensure the prerequisites are installed ([VirtualBox] `v5.1.x` and [Vagrant] `v1.9.x`), before running `vagrant up` command.*
 
-#### Vagrantfile Options
+### Vagrantfile Options
 
 The following [Vagrant] options are available, they can be set globally as part of the system's Environment Variables or passed-in as part of `vagrant up` command, e.g. `CASS_MEM=4096 CASS_CPU=4 vagrant up`.
 
@@ -41,6 +45,7 @@ Please refer to the following for DataStax Enterprise Community distribution typ
 
 [Azul Zulu]: https://www.azul.com/products/zulu/
 [SIGAR binaries]: https://sourceforge.net/projects/sigar/
+[.travis.yml]: https://github.com/builtamont-oss/cassandra-migration/blob/master/.travis.yml
 [Vagrant]: https://www.vagrantup.com/
 [Vagrantfile]: https://github.com/builtamont-oss/cassandra-migration/blob/master/Vagrantfile#L89
 [VirtualBox]: https://www.virtualbox.org/
