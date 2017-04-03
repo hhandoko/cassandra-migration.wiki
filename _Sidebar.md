@@ -3,5 +3,6 @@
 1. [Getting Started](https://github.com/builtamont-oss/cassandra-migration/wiki/Getting-Started)
 1. [Migrations](https://github.com/builtamont-oss/cassandra-migration/wiki/Migrations)
    1. [Configuration / Options](https://github.com/builtamont-oss/cassandra-migration/wiki/Configuration-Options)
+   1. [Script Types (CQL / Java classes)](https://github.com/builtamont-oss/cassandra-migration/wiki/Script-Types)
    1. [Standalone Migration](https://github.com/builtamont-oss/cassandra-migration/wiki/Standalone-Migration)
    1. [Library API Migration](https://github.com/builtamont-oss/cassandra-migration/wiki/API-Migration)
