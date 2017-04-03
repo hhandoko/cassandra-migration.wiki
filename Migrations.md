@@ -6,6 +6,11 @@
 * Migrate schema using CQL files, Java classes, or a combination of both
 * Configuration via passed-in system properties or centralised in a configuration file
 
+## Cluster Coordination
+
+* Schema version tracking statements use `ConsistencyLevel.ALL` for clustered hosts, otherwise `ConsistencyLevel.ONE` for single host.
+* Users should manage their own consistency level in the migration scripts.
+
 ## Schema Tracking
 
 Applied schemas are tracked using a migration version table, as follows:
