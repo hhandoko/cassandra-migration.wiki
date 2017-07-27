@@ -2,6 +2,7 @@
 
 The goal for `v1.0.0` is to bring `cassandra-migration` close to feature parity with [Flyway]. Whilst significant effort has been put into updating its internal utilities and method signatures, as it stands, two key features are not yet implemented:
 
+* Update to latest DataStax Cassandra driver (`3.3.x`)
 * Support for callbacks (as per [Flyway callback])
 * Support for [Repair] command
 
