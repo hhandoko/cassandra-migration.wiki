@@ -10,11 +10,11 @@ Run `mvn verify` to run the integration tests.
 
 The following table outlines the different types of JVM version and Cassandra distributions the `cassandra-migration` is being release-tested against:
 
-| Casandra Distribution         | OpenJDK 1.7 | Oracle JDK 1.7 | Oracle JDK 1.8 |
-| ----------------------------- |:-----------:|:--------------:|:--------------:|
-| Embedded Cassandra            |             |                | `YES`          |
-| Apache Cassandra 3.9          |             |                | `YES`          |
-| DataStax Enterprise Community | `YES`       | `YES`          | `YES`          |
+| Casandra Distribution         | OpenJDK 1.7 | Oracle JDK 1.8 |
+| ----------------------------- |:-----------:|:--------------:|
+| Embedded Cassandra            |             | `YES`          |
+| Apache Cassandra 3.11         |             | `YES`          |
+| DataStax Enterprise Community |             | `YES`          |
 
 Please refer to the [.travis.yml] file to view the exact Travis CI configuration.
 
