@@ -15,7 +15,7 @@ Binaries and dependency information for Maven, Ivy, Gradle and others can be fou
 Example for Maven:
 ``` xml
 <dependency>
-    <groupId>com.builtamont</groupId>
+    <groupId>com.hhandoko</groupId>
     <artifactId>cassandra-migration</artifactId>
     <version>{{MAJOR.minor.patch}}</version>
 </dependency>
@@ -35,4 +35,4 @@ Example for Maven:
 </repositories>
 ```
 
-[Maven Central]: http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.builtamont%22%20AND%20a%3A%22cassandra-migration%22
+[Maven Central]: http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.hhandoko%22%20AND%20a%3A%22cassandra-migration%22
