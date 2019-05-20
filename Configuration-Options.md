@@ -8,6 +8,7 @@ Refer to [Typesafe Config] library documentation or refer to [reference.conf] fo
 * `cassandra.migration.cluster.port`: CQL native transport port. (default=`9042`)
 * `cassandra.migration.cluster.username`: Username for password authenticator. (optional)
 * `cassandra.migration.cluster.password`: Password for password authenticator. (optional)
+* `cassandra.migration.cluster.enablessl`: Enable SSL. (optional)
 * `cassandra.migration.cluster.truststore`: Path to `truststore.jks` for Cassandra client SSL. (optional)
 * `cassandra.migration.cluster.truststore_password`: Password for `truststore.jks`. (optional)
 * `cassandra.migration.cluster.keystore`: Path to `keystore.jks` for Cassandra client SSL with certificate authentication. (optional)
